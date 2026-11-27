@@ -20,6 +20,7 @@ const Netherlands = lazy(() => import('./pages/Netherlands.jsx'));
 const Oman = lazy(() => import('./pages/Oman.jsx'));
 const EuropeanStatesComparison = lazy(() => import('./pages/EuropeanStatesComparison.jsx'));
 const Songs = lazy(() => import('./pages/Songs.jsx'));
+const AsianStatesComparison = lazy(() => import('./pages/AsianStatesComparison.jsx'))
 
 const workPageComponents = {
   species: Species,
@@ -35,6 +36,7 @@ const workPageComponents = {
   oman: Oman,
   'european-states-comparison': EuropeanStatesComparison,
   songs: Songs,
+  'asian-states-comparison': AsianStatesComparison
 };
 
 export default function App() {

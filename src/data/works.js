@@ -166,6 +166,16 @@ export const works = [
     description: "Аналіз звукового складу народних пісень.",
     documentTitle: "Пісні | Українська мова | Синапс",
   },
+  {
+    id: 'asian-states-comparison',
+    subject: 'geography',
+    slug: 'asian-states-comparison',
+    path: '/geography/asian-states-comparison',
+    title: 'Практична робота',
+    shortTitle: 'Порівняння держав Азії',
+    description: 'Порівняльна характеристика двох держав Азії за планом практичної роботи.',
+    documentTitle: 'Порівняння держав Азії | Географія | Синапс',
+  }
 ];
 
 export const homeMeta = {
